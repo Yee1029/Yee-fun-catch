@@ -121,3 +121,20 @@
 .previewWrap{overflow:hidden}
 @media(max-width:650px){.cropModeTabs{flex-wrap:wrap}.phone.landscapePreview{width:100%;padding:8px;border-width:3px}}
 /* Keep the landscape crop independent of the portrait crop */
+
+
+/* v1.5: clear prize reveal and prominent default-prize setup */
+.resultCard{text-align:center;max-width:480px!important;padding:30px 26px!important}
+.resultKicker{font-size:13px;letter-spacing:.12em;color:#64748b;font-weight:700}
+.resultCard h2{font-size:27px;margin:10px 0 14px;color:#24364d}
+.resultBoard{font-size:17px;color:#475569;margin:8px 0 14px}
+.resultPrize{font-size:clamp(28px,5vw,42px);font-weight:900;line-height:1.25;margin:14px 0 18px;overflow-wrap:anywhere}
+.resultClose{width:100%;margin-top:12px;min-height:52px;font-size:17px}
+.defaultPrizePanel{border:2px solid #e7bd69;background:linear-gradient(135deg,#fffaf0,#fff);border-radius:16px;padding:18px;margin:20px 0 26px}
+.defaultPrizeHeading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.defaultPrizeHeading h3{font-size:21px;margin:0 0 6px;color:#805414}
+.defaultPrizeHeading p{margin:0 0 12px}
+.defaultPrizeTag{white-space:nowrap;background:#f7e7c1;color:#805414;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:800}
+.prizeColumnLabels{display:grid;grid-template-columns:1fr 90px 70px 40px;gap:8px;color:#64748b;font-size:12px;font-weight:700;padding:0 4px}
+.prizeHint{font-size:13px;line-height:1.6;color:#795d2e;background:#fff4d9;border-radius:10px;padding:10px 12px;margin:12px 0 0}
+@media(max-width:650px){.defaultPrizePanel{padding:13px}.defaultPrizeHeading{display:block}.defaultPrizeTag{display:inline-block;margin-bottom:10px}.prizeColumnLabels{grid-template-columns:1fr 65px 58px 35px}}
