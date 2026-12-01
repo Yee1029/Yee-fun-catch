@@ -106,3 +106,18 @@
     background: rgba(255,255,255,.70) !important;
   }
 }
+
+/* v1.4: independent portrait and landscape crop editor */
+.cropModeTabs{display:flex;gap:8px;margin:12px 0}
+.cropModeTabs button.active{background:#245b96;color:#fff}
+.cropControls{padding:12px 14px;background:#f5f8fc;border:1px solid #e2eaf3;border-radius:12px}
+.phone{position:relative;touch-action:none;cursor:grab;background-repeat:no-repeat!important}
+.phone:active{cursor:grabbing}
+.phone.landscapePreview{width:min(100%,1040px);aspect-ratio:16/9;min-height:0;height:auto;border-width:5px;border-radius:14px;padding:clamp(14px,2vw,28px)}
+.phone.landscapePreview .phoneHead{padding:clamp(5px,1vw,12px);background:rgba(255,255,255,.35);border-radius:10px}
+.phone.landscapePreview .previewCells{grid-template-columns:repeat(9,minmax(0,1fr));gap:clamp(4px,.7vw,10px);margin-top:clamp(7px,1vw,14px)}
+.phone.landscapePreview .cell{aspect-ratio:1.15;font-size:clamp(10px,1.25vw,18px);border-radius:8px}
+.phone:not(.landscapePreview) .previewCells{grid-template-columns:repeat(5,minmax(0,1fr))}
+.previewWrap{overflow:hidden}
+@media(max-width:650px){.cropModeTabs{flex-wrap:wrap}.phone.landscapePreview{width:100%;padding:8px;border-width:3px}}
+/* Keep the landscape crop independent of the portrait crop */
