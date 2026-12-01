@@ -23,3 +23,46 @@
 @media (orientation:landscape) and (min-width:700px){.playerWrap{padding-left:clamp(20px,3vw,56px);padding-right:clamp(20px,3vw,56px)}.playerBody #playArea{min-height:calc(100dvh - 36px)}.playerCells{grid-template-columns:repeat(auto-fit,minmax(clamp(66px,6.8vw,132px),1fr))}.playerCells .cell{min-height:clamp(62px,10vh,118px)}}
 @media (orientation:portrait) and (max-width:700px){.playerCells{grid-template-columns:repeat(5,minmax(0,1fr))}.playerCells .cell{min-height:clamp(48px,12vw,72px)}.playerWrap{padding:0 10px}.playerBody #playArea,.playerBody #chooser{padding:14px}}
 @media (min-width:1500px){.playerCells{gap:18px}.playerCells .cell{min-height:120px}}
+
+
+/* v1.2: reveal the selected full-screen background and simplify claim confirmation */
+.playerBody #playArea,
+.playerBody #chooser {
+  background: rgba(255,255,255,.38);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(255,255,255,.52);
+  box-shadow: 0 10px 34px rgba(20,35,55,.10);
+}
+.playerBody .playerHero {
+  background: rgba(255,255,255,.20);
+  -webkit-backdrop-filter: blur(1px);
+  backdrop-filter: blur(1px);
+}
+.playerCells .cell {
+  background: rgba(255,255,255,.78);
+  border-color: rgba(255,255,255,.88);
+}
+.playerCells .cell.taken {
+  background: rgba(225,229,235,.82);
+}
+.modalCard {
+  max-width: 440px;
+}
+.modalCard #confirmText {
+  line-height: 1.55;
+  margin: 14px 0 22px;
+}
+@media (max-width: 650px) {
+  .playerBody #playArea,
+  .playerBody #chooser {
+    background: rgba(255,255,255,.32);
+    padding: 14px;
+  }
+  .playerBody .playerHero {
+    background: rgba(255,255,255,.18);
+  }
+  .modalCard {
+    padding: 22px;
+  }
+}
