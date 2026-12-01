@@ -7,7 +7,10 @@
 <section class="defaultPrizePanel"><div class="defaultPrizeHeading"><div><h3>🎁 預設獎品設定</h3><p class="muted">在這裡設定玩家選位後可能獲得的獎品。每個選位區獨立設定。</p></div><span class="defaultPrizeTag">先設定獎品</span></div>
 <div class="prizeColumnLabels"><span>獎品名稱</span><span>數量</span><span>顏色</span><span></span></div>
 <div id="prizeRows"></div><button id="addPrize" class="secondary">＋ 新增預設獎品</button>
-<p class="prizeHint">獎品會在儲存選位區時隨機分配到號碼。沒有分配獎品的格子會顯示「本次未抽中獎品」。獎品數量總和不可超過選位格數。</p></section>
+<p class="prizeHint">先新增獎品與數量，再按「隨機分配」產生配置。確認預覽後按「儲存刮刮樂」保存位置；「儲存獎單」可下載 Excel 可開啟的 CSV 獎單。沒有獎品的格子會顯示「未中獎」。</p>
+<div class="prizeLayoutActions"><button type="button" id="randomizePrizes" class="secondary">🎲 隨機分配</button><button type="button" id="saveScratchcard" class="primary">儲存刮刮樂</button><button type="button" id="downloadPrizeSheet" class="ghost">↓ 儲存獎單</button></div>
+<div id="prizeLayoutStatus" class="layoutStatus">尚未產生獎品位置，請先按「隨機分配」。</div>
+<div id="prizeLayoutPreview" class="prizeLayoutPreview"></div></section>
 <h3>背景主題</h3><div id="themes" class="themes"></div><div class="row between"><label class="grow">自訂背景照片（可留空）<input id="bgFile" type="file" accept="image/*"></label><button id="removeBg" class="ghost">移除照片</button></div><div id="cropTools" class="hidden">
 <div class="cropModeTabs"><button type="button" class="secondary active" data-crop-mode="phone">直向裁切</button><button type="button" class="secondary" data-crop-mode="landscape">橫向裁切</button></div>
 <div id="phoneCropControls" class="grid2 cropControls"><label>水平位置<input id="cropX" type="range" min="0" max="100" value="50"></label><label>垂直位置<input id="cropY" type="range" min="0" max="100" value="50"></label><label>縮放<input id="cropZoom" type="range" min="100" max="300" value="100"></label><p class="muted">此設定只套用於手機直向畫面。拖曳預覽照片可調整人物位置。</p></div>
