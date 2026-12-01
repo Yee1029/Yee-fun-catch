@@ -152,3 +152,22 @@
 /* v1.7: editor feedback and background preview status */
 #bgPreviewStatus{margin:8px 0;padding:8px 11px;background:#edf4fb;border-radius:8px}
 #boardEditor button:disabled{opacity:.58;cursor:wait}
+
+/* v1.8: unified centered operation dialogs */
+#notice{display:none!important}
+.statusModal{position:fixed;inset:0;z-index:9999;background:rgba(13,25,43,.58);display:grid;place-items:center;padding:18px;backdrop-filter:blur(3px)}
+.statusModal.hidden{display:none}
+.statusModalCard{position:relative;width:min(100%,460px);background:#fff;border-radius:20px;padding:30px 28px 24px;text-align:center;box-shadow:0 24px 80px rgba(0,0,0,.25);animation:statusPop .18s ease-out}
+.statusModalX{position:absolute;right:13px;top:10px;border:0;background:transparent;color:#64748b;font-size:28px;line-height:1;padding:4px 9px}
+.statusModalIcon{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;background:#e7f6ed;color:#16834a;font-size:29px;font-weight:900}
+.statusModal h2{font-size:23px;margin:0 0 12px;color:#24364d}
+.statusModal p{font-size:16px;line-height:1.7;color:#526176;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 22px}
+.statusModal button.primary{min-width:140px;min-height:46px}
+.statusModal[data-kind="error"] .statusModalIcon{background:#fff0ee;color:#bd3428}
+.statusModal[data-kind="error"] .statusModalIcon:before{content:"!";}.statusModal[data-kind="error"] .statusModalIcon{font-size:0}.statusModal[data-kind="error"] .statusModalIcon:before{font-size:29px}
+.statusModal[data-kind="progress"] .statusModalIcon{background:#eaf2fb;color:#245b96;animation:statusPulse 1.1s infinite}
+.statusModal[data-kind="progress"] .statusModalIcon:before{content:"…";font-size:27px}
+.statusModal[data-kind="progress"] .statusModalIcon{font-size:0}
+@keyframes statusPop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes statusPulse{50%{opacity:.45}}
+@media(max-width:560px){.statusModalCard{padding:28px 20px 20px}.statusModal p{font-size:15px}}

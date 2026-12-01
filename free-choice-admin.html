@@ -21,4 +21,14 @@
 
 <div class="row between actions"><button id="deleteBoard" class="danger ghost">刪除此選位區</button><button id="saveBoard" class="primary">儲存選位區</button></div></section>
 <section id="sharePanel" class="panel hidden"><h2>活動分享</h2><p class="muted">活動入口可讓玩家先選擇區域；每個選位區也有自己的直達連結。</p><div id="shareLinks"></div></section>
-</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script src="config.js"></script><script src="free-choice-admin.js"></script></body></html>
+</main>
+<div id="statusModal" class="statusModal hidden" role="dialog" aria-modal="true" aria-labelledby="statusModalTitle">
+  <div class="statusModalCard">
+    <button type="button" id="statusModalClose" class="statusModalX" aria-label="關閉">×</button>
+    <div class="statusModalIcon" aria-hidden="true">✓</div>
+    <h2 id="statusModalTitle">操作完成</h2>
+    <p id="statusModalText"></p>
+    <button type="button" id="statusModalOk" class="primary">確定</button>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script src="config.js"></script><script src="free-choice-admin.js"></script></body></html>
