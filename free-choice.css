@@ -148,3 +148,7 @@
 .layoutCell b{font-size:20px;color:#26384e}.layoutCell span{font-size:12px;font-weight:700;color:#3d4c60;line-height:1.3}.layoutCell.noPrize{border:1px dashed #cbd5e1;background:#f5f7fa}.layoutCell.noPrize span{color:#8a96a5}
 #saveBoard:disabled,#saveScratchcard:disabled{opacity:.55;cursor:wait}
 @media(max-width:650px){.prizeLayoutActions{display:grid;grid-template-columns:1fr}.prizeLayoutPreview{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.layoutCell{min-height:68px}}
+
+/* v1.7: editor feedback and background preview status */
+#bgPreviewStatus{margin:8px 0;padding:8px 11px;background:#edf4fb;border-radius:8px}
+#boardEditor button:disabled{opacity:.58;cursor:wait}
