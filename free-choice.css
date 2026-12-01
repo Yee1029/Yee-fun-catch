@@ -66,3 +66,43 @@
     padding: 22px;
   }
 }
+
+
+/* v1.3: landscape photo subject visibility — reduce opaque overlays */
+@media (orientation: landscape) and (min-width: 700px) {
+  .playerBody #playArea,
+  .playerBody #chooser {
+    background: rgba(255,255,255,.12) !important;
+    -webkit-backdrop-filter: blur(1px);
+    backdrop-filter: blur(1px);
+    border-color: rgba(255,255,255,.28);
+    box-shadow: 0 8px 28px rgba(15,25,40,.08);
+  }
+  .playerBody .playerHero {
+    background: rgba(255,255,255,.10) !important;
+    -webkit-backdrop-filter: blur(1px);
+    backdrop-filter: blur(1px);
+  }
+  .playerBody .playerCells .cell {
+    background: rgba(255,255,255,.56) !important;
+    border-color: rgba(255,255,255,.72);
+    box-shadow: 0 2px 8px rgba(20,35,55,.08);
+  }
+  .playerBody .playerCells .cell.taken {
+    background: rgba(215,221,230,.62) !important;
+  }
+}
+
+/* Portrait retains stronger surfaces for small-screen readability */
+@media (orientation: portrait), (max-width: 699px) {
+  .playerBody #playArea,
+  .playerBody #chooser {
+    background: rgba(255,255,255,.28) !important;
+  }
+  .playerBody .playerHero {
+    background: rgba(255,255,255,.16) !important;
+  }
+  .playerBody .playerCells .cell {
+    background: rgba(255,255,255,.70) !important;
+  }
+}
